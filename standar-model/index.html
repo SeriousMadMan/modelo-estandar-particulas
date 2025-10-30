@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelo Estándar</title>
+    <script defer src="app.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  </head>
+
+  <body class="bg-gray-900 text-white font-sans">
+
+    <!-- 🔹 Encabezado -->
+    <header class="py-6 bg-blue-800 shadow-lg relative">
+      <div class="absolute right-20 top-2">
+        <img src="Uni-logo_transparente_granate.png" alt="Logo" class="h-28 w-24 opacity-80">
+      </div>
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-3xl font-bold">Partículas del Modelo Estándar</h1>
+        <p class="text-gray-300">Quarks, Leptones y Bosones Fundamentales</p>
+        <p class="text-pink-200">By: O. Meza</p>
+      </div>
+    </header>
+
+    <!-- 🔸 SECCIÓN 1: Partículas -->
+    <main class="px-6">
+      <section class="text-center my-12">
+        <h1 class="text-4xl font-bold mb-4 text-white">🧩 Partículas del Modelo Estándar</h1>
+        <p class="text-gray-300 mb-8 max-w-2xl mx-auto">
+          El Modelo Estándar describe las partículas fundamentales y las fuerzas que rigen el universo (excepto la gravedad).  
+          Haz clic en una partícula para conocer su historia.
+        </p>
+
+        <div id="particle-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+      </section>
+
+      <!-- 🔸 SECCIÓN 2: Experimentos -->
+      <section class="text-center my-16">
+        <h2 class="text-3xl font-bold mb-4 text-white">🔬 Experimentos que Confirmaron el Modelo Estándar</h2>
+        <p class="text-gray-300 mb-8 max-w-2xl mx-auto">
+          Diversos experimentos históricos confirmaron las predicciones del Modelo Estándar y el descubrimiento de sus partículas.
+        </p>
+
+        <div id="experiment-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </section>
+    </main>
+
+    <!-- 🔹 Modal (información ampliada) -->
+    <div id="modal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50">
+      <div class="bg-gray-800 rounded-2xl p-6 max-w-md mx-auto text-center shadow-xl transform transition-all scale-95">
+        <h3 id="modal-title" class="text-2xl font-bold mb-2 text-white"></h3>
+        <p id="modal-info" class="text-gray-300 text-sm mb-4"></p>
+        <button id="close-modal" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-full transition">
+          Cerrar
+        </button>
+      </div>
+    </div>
+
+    <!-- 🔹 Pie de página -->
+    <footer class="text-center text-gray-400 text-sm py-6 border-t border-gray-700">
+      © 2025 Modelo Estándar — Expociencia UNI 2025
+    </footer>
+
+  </body>
+</html>
